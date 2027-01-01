@@ -1,3 +1,11 @@
+||a-ads.com^$third-party,domain=mirrorkomik.info
+    redundant with:
+    ||a-ads.com^
+
+||acceptable.a-ads.com^$third-party,domain=mirrorkomik.info
+    redundant with:
+    ||a-ads.com^
+
 ||acrossexterminatorfoggy.com^$third-party
     redundant with:
     ||acrossexterminatorfoggy.com^
@@ -26,6 +34,22 @@
     redundant with:
     ||fozekikikiminu.com^
 
+||go.greentrafsa.com/smartpop/
+    redundant with:
+    ||greentrafsa.com^
+
+||greentrafsa.com^$third-party
+    redundant with:
+    ||greentrafsa.com^
+
+||jsc.mgid.com^$third-party
+    redundant with:
+    ||mgid.com^
+
 ||pic.desu.xxx/content/banner/$image
     redundant with:
     ||desu.xxx/content/banner/
+
+||servedby.mgid.com^$third-party
+    redundant with:
+    ||mgid.com^
